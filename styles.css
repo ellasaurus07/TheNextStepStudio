@@ -1,0 +1,162 @@
+body {
+    background-color: black;
+}
+
+.toolbar9 img,
+.toolbar10 img,
+.toolbar11 img,
+.toolbar12 img,
+.toolbar13 img,
+.toolbar14 img,
+.toolbar15 img,
+.toolbar16 img,
+.toolbar17 img,
+.toolbar18 img,
+.toolbar19 img,
+.toolbar20 img {
+    height: 90px;
+}
+
+.toolbar9,
+.toolbar10,
+.toolbar11,
+.toolbar12,
+.toolbar13,
+.toolbar14,
+.toolbar15,
+.toolbar16,
+.toolbar17,
+.toolbar18,
+.toolbar19,
+.toolbar20 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.toolbar9 ul,
+.toolbar10 ul,
+.toolbar11 ul,
+.toolbar12 ul,
+.toolbar13 ul,
+.toolbar14 ul,
+.toolbar15 ul,
+.toolbar16 ul,
+.toolbar17 ul,
+.toolbar18 ul,
+.toolbar19 ul,
+.toolbar20 ul {
+    background-color:black;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.toolbar9 button,
+.toolbar10 button,
+.toolbar11 button,
+.toolbar12 button,
+.toolbar13 button,
+.toolbar14 button,
+.toolbar15 button,
+.toolbar16 button,
+.toolbar17 button,
+.toolbar18 button,
+.toolbar19 button,
+.toolbar20 button {
+    display:block;
+    color:white;
+    text-align:center;
+    padding: 30px;
+    text-decoration:none;
+    font-size:30px;
+    font-weight: bold;
+    font-family:'League Spartan', sans-serif;
+    border: none;
+    border-radius: 10px;
+    overflow:hidden;
+    background-color:darkblue;
+}
+
+.toolbar9 button:hover,
+.toolbar10 button:hover,
+.toolbar11 button:hover,
+.toolbar12 button:hover,
+.toolbar13 button:hover,
+.toolbar14 button:hover,
+.toolbar15 button:hover,
+.toolbar16 button:hover,
+.toolbar17 button:hover,
+.toolbar18 button:hover,
+.toolbar19 button:hover,
+.toolbar20 button:hover {
+    background-color: black;
+}
+
+.hiphop-video,
+.ballet-video,
+.jazz-video,
+.popping-video,
+.breaking-video,
+.heels-video,
+.contemporary-video,
+.tap-video,
+.afro-video,
+.salsa-video,
+.kpop-video,
+.bachata-video {
+    display: flex;
+    gap: 30px;
+}
+
+.hiphop-page h2,
+.ballet-page h2,
+.jazz-page h2,
+.popping-page h2,
+.breaking-page h2,
+.heels-page h2,
+.contemporary-page h2,
+.tap-page h2,
+.afro-page h2,
+.salsa-page h2,
+.kpop-page h2,
+.bachata-page h2 {
+    text-align: center;
+    color: white;
+    font-size: 60px;
+    font-family: 'League Spartan',sans-serif;
+    margin-top: 0%;
+}
+
+.hiphop,
+.ballet,
+.jazz,
+.popping,
+.breaking,
+.heels,
+.contemporary,
+.tap,
+.afro,
+.salsa,
+.kpop,
+.bachata {
+    margin-left: 2%;
+    height: 460px;
+    border-radius: 10px;
+}
+
+.define p {
+    color:white;
+    font-size: 50px;
+    text-align: center;
+    font-family: 'League Spartan',sans-serif;
+    padding: 0px 40px;
+    word-spacing: 0px;
+}
+
+.explain {
+    display: block;
+    background-color: darkblue;
+    padding: 10px;
+    border-radius: 10px;
+}

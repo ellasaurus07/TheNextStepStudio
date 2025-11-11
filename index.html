@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<head>
+    <meta name="viewport" content="width=device-width", intial-scale="1.0">
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan&display=swap" rel="stylesheet">
+</head>
+<body>
+        <nav id="home" class="toolbar">
+            <section>
+                <img src="nextstep.png" alt="Logo">
+            </section>
+        <ul class="navbar">
+            <li><button onclick="scrollToSection('styles')">STYLES</button></li>
+            <li><button onclick="scrollToSection('levels')">LEVELS</button></li>
+            <li><a href="Instructors.html">INSTRUCTORS</a></li>
+            <li><a href="Blog.html">BLOG</a></li>
+        </ul>
+        <script>
+            function scrollToSection(id) {
+               const section=document.getElementById(id);
+               section.scrollIntoView({behavior:'smooth'});
+            }
+        </script>
+        <ul class="book">
+            <li><a href="Book a Class.html">BOOK A CLASS</a></li>
+        </ul>
+    </nav>
+
+    <section class="video">
+        <video autoplay muted loop class="play">
+            <source src="dancevid (1) (1).mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <ul class="started">
+        <li><a href="Get Started.html">GET STARTED</a></li>
+    </ul>
+    </nav>
+        
+    <section id="styles" class="dance-styles">
+        <h2>DIFFERENT DANCE STYLES</h2>
+        <div class="dance-grid">
+            <a href="hiphop.html" class="box">HIP HOP</a>
+            <a href="jazz.html" class="box">JAZZ</a>
+            <a href="popping.html" class="box">POPPING</a>
+            <a href="breaking.html" class="box">BREAKING</a>
+            <a href="contemporary.html" class="box">CONTEMPORARY</a>
+            <a href="afro.html" class="box">AFRO</a>
+            <a href="salsa.html" class="box">SALSA</a>  
+            <a href="kpop.html" class="box">KPOP</a>
+            <a href="bachata.html" class="box">BACHATA</a>
+        </div>
+    </section>
+
+    <section id="levels" class="dance-levels">
+        <h2>DANCE LEVELS</h2>
+        <div class="levels-grid">
+            <a href="new.html" class="box2">NEW</a>
+            <a href="Beginner.html" class="box2">BEGINNER</a>
+            <a href="intermediate.html" class="box2">INTERMEDIATE</a>
+            <a href="Advanced.html" class="box2">ADVANCED</a>
+        </div>
+    </section>
+
+   <div class="member">
+        <div>BECOME THE NEXT MEMBER OF NEXT STEP STUDIO!</div>
+   </div>
+
+   <footer class="contact-info">
+    <div class="contacts">
+        <h2>CONTACT INFORMATION</h2>
+        <p>Contact Number: +974 6623 4078 , +974 5039 8239</p>
+        <p>Email: NextStepStudio07@gmail.com</p>
+        <p>Location: The Pearl</p>
+        <p>Open: Sunday to Thursday</p>
+        <p>Working Hours: 2pm to 10pm</p>
+        <p>FOLLOW US ON:</p>
+        <a href="https://www.instagram.com/nextstepstudio07/?hl=en">INSTAGRAM</a>
+    </div>
+   </footer>
+</body>
+</html>

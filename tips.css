@@ -1,0 +1,87 @@
+body {
+    background-color: black;
+}
+
+.toolbar4 {
+    display: flex;
+    justify-content: space-between;
+}
+.toolbar4 img {
+    height: 90px;
+}
+
+.toolbar4 {
+        display: flex;
+        justify-content: space-between;
+}
+
+.toolbar4 ul {
+        background-color:black;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+}
+
+
+.toolbar4 button {
+        display:block;
+        color:white;
+        text-align:center;
+        padding: 30px;
+        text-decoration:none;
+        font-size:30px;
+        font-weight: bold;
+        font-family:'League Spartan', sans-serif;
+        border: none;
+        border-radius: 10px;
+        overflow:hidden;
+        background-color:darkblue;
+}
+
+.toolbar4 button:hover {
+        background-color: black;
+}
+
+.tips {
+        color: white;
+        text-align: center;
+        font-family: 'League Spartan',sans-serif;
+}
+
+.tips h2 {
+        font-size: 50px;
+        position: relative;
+        top: -40px;
+}
+
+.tips2 {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+    padding: 25px;
+    position: relative;
+    top: -50px;
+}
+
+.box7 {
+    color: white;
+    background-color: darkblue;
+    font-size: 35px;
+    font-family: 'League Spartan',sans-serif;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+
+
+.teach {
+        color: white;
+        font-size: 35px;
+        font-family: 'League Spartan',sans-serif;
+        text-align: center;
+        position: relative;
+        top: -70px;
+}
+
+

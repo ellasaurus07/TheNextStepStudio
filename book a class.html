@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<head>
+    <meta name="viewport" content="width=device-width", intial-scale="1.0">
+    <link rel="stylesheet" href="book a class.css">
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="toolbar0">
+        <ul>
+            <li><button onclick="window.location.href='index.html'">HOME</button></li>
+        </ul>
+    </nav>
+
+    <section id="book-class">
+        <h2>BOOK A CLASS</h2>
+        <form onsubmit="return validate();">
+            <label for="name">YOUR NAME:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name">
+
+            <label for="age">YOUR AGE:</label>
+            <input type="number" id="age" name="age" min="1" max="100" placeholder="Enter your age">
+
+            <label for="dance">DANCE STYLES:</label>
+            <select id="dance" name="dance">
+                <option value="HIPHOP">HIPHOP</option>
+                <option value="BALLET">BALLET</option>
+                <option value="JAZZ">JAZZ</option>
+                <option value="POPPING">POPPING</option>
+                <option value="BREAKING">BREAKING</option>
+                <option value="HEELS">HEELS</option>
+                <option value="CONTEMPORARY">CONTEMPORARY</option>
+                <option value="TAP">TAP</option>
+                <option value="AFRO">AFRO</option>
+                <option value="SALSA">SALSA</option>
+                <option value="KPOP">HIPHOP</option>
+            </select>
+
+            <label for="date">DATE:</label>
+            <input type="date" id="date" name="date">
+
+            <label for="time">TIME:</label>
+            <input type="time" id="time" name="date">
+
+            <input type="submit" value="Book Now">
+        </form>
+
+        <script>
+        function validate() {
+            let name=document.getElementById("name").value;
+            let age=document.getElementById("age").value;
+            let dance=document.getElementById("dance").value;
+            let date=document.getElementById("date").value;
+            let time=document.getElementById("time").value;
+
+            alert("Thank You For Booking!");
+            window.location.href="index.html";
+
+            return false;
+        }
+    </script>
+    </section>
+</body>
+</html>

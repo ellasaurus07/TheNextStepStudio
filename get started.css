@@ -1,0 +1,111 @@
+body {
+    background-color: black;
+}
+
+.get-started {
+    color: white;
+    font-family: 'League Spartan',sans-serif;
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+    position: relative;
+    top: -30px;
+}
+
+table td {
+    color: white;
+    font-family: 'League Spartan',sans-serif;
+    font-size: 40px;
+    padding: 12px;
+    background-color: darkblue;
+    height: 100px;
+    width: 300px;
+    font-weight: bold;
+    position: relative;
+    top: -30px;
+}
+
+table {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+input[type="text"] {
+    height: 40px;
+    width: 300px;
+    font-size: 20px;
+}
+
+input[value="Sign Up"] {
+    color: black;
+    font-family: 'League Spartan',sans-serif;
+    font-size: 35px;
+    height: 70px;
+    width: 300px;
+    font-weight: bold;
+    margin-left: 175px;
+}
+
+.toolbar01 button {
+    display:block;
+    color:white;
+    text-align:center;
+    padding: 30px;
+    text-decoration:none;
+    font-size:30px;
+    font-weight: bold;
+    font-family:'League Spartan', sans-serif;
+    border: none;
+    border-radius: 10px;
+    overflow:hidden;
+    background-color:darkblue;
+}
+
+.toolbar01 li {
+    display: flex;
+    align-items: right;
+    justify-content: right;
+}
+
+.toolbar01 button:hover {
+    background-color: black;
+}
+
+.login {
+    font-size: 20px;
+    color: white;
+    font-family: 'League Spartan',sans-serif;
+    position: relative;
+    bottom: -10px;
+}
+
+.login a {
+    color: white;
+}
+
+@media only screen and (max-width: 768px) {
+    table td {
+        color: white;
+        font-family: 'League Spartan',sans-serif;
+        font-size: 30px;
+        padding: 12px;
+        background-color: darkblue;
+        height: 100px;
+        width: 100px;
+        font-weight: bold;
+        position: relative;
+        top: -10px;
+    } 
+
+    .get-started {
+        color: white;
+        font-family: 'League Spartan',sans-serif;
+        font-size: 50px;
+        font-weight: bold;
+        text-align: center;
+        position: relative;
+        top: -10px;
+    }
+}

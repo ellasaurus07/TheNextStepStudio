@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<head>
+    <meta name="viewport" content="width=device-width", intial-scale="1.0">
+    <link rel="stylesheet" href="login.css">
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="toolbar02">
+        <ul>
+            <li><button onclick="window.location.href='index.html'">HOME</button></li>
+        </ul>
+    </nav>
+
+    <div class="log-in">
+        <div>LOG IN</div>
+    </div>
+
+    <form onsubmit="return validate()">
+    <div id="box">
+        <table>
+            <tr>
+                <td>Email:</td>
+                <td><input type="text" id="email" name="email"></td>
+            </tr>
+            <tr>
+                <td>Password:</td>
+                <td><input type="text" id="password" name="password" required minlength="8"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="submit" value="Log In"></td>
+            </tr>
+        </table>
+    </form>
+</div>
+
+    <script>
+        function validate() {
+            let email=document.getElementById("email").value;
+            let password=document.getElementById("password");
+
+            alert("Welcome Back!");
+            window.location.href="index.html";
+
+            return false;
+            }
+    </script>
+</body>
+</html>
+</body>
+</html>
